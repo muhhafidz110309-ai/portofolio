@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+<<<<<<< HEAD
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Portfolio Muhammad Hafidz - Web Developer & UI/UX Enthusiast">
+    <title>Muhammad Hafidz — Portfolio</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icons & Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+=======
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Hafidz — Portfolio</title>
+
+    <!-- Bootstrap & Fonts -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS Terpisah -->
+>>>>>>> 028df4d (Pesan perubahan)
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-logo">HAFIDZ.PORTFOLIO</div>
+        <div class="loader-bar"></div>
+        <div class="loader-text">Initializing Portfolio...</div>
+    </div>
+
+<<<<<<< HEAD
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <div class="hero-container">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="dot"></span>
+                Available for collaboration
+            </div>
+            <h1 class="hero-title">
+                <span class="line"><span class="word">Hello, I'm</span></span>
+                <span class="line"><span class="word text-gradient">Muhammad</span></span>
+                <span class="line"><span class="word text-gradient">Hafidz</span></span>
+            </h1>
+            <p class="hero-subtitle">
+                <span class="prompt">$</span>
+                <span class="typewriter" id="typewriter"></span>
+            </p>
+            <p class="hero-desc">
+                Siswa Program Keahlian Rekayasa Perangkat Lunak (RPL) yang memiliki minat dalam
+                UI/UX Design, Web Development, serta pengembangan website modern yang responsif,
+                menarik, dan mudah digunakan. Selalu antusias mempelajari teknologi baru untuk
+                menciptakan solusi digital yang inovatif dan bermanfaat.
+            </p>
+            <div class="hero-actions">
+                <a href="assets/my_cv.pdf" class="btn-primary-custom" download data-cursor>
+                    <span>Download CV</span>
+                    <i class="bi bi-download"></i>
+                </a>
+                <a href="#projects" class="btn-outline-custom" data-cursor>
+                    <i class="bi bi-code-slash"></i>
+                    <span>My Projects</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <h3 data-count="18">0</h3>
+                    <p>Years Old</p>
+                </div>
+                <div class="stat-item">
+                    <h3 data-count="5">0</h3>
+                    <p>Skills</p>
+                </div>
+                <div class="stat-item">
+                    <h3 data-count="4">0</h3>
+                    <p>Projects</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="orbit">
+                <div class="orbit-ring"><div class="orbit-dot"></div></div>
+                <div class="orbit-ring"><div class="orbit-dot"></div></div>
+                <div class="orbit-ring"><div class="orbit-dot"></div></div>
+                <div class="avatar-container">
+                    <div class="avatar-inner">
+                        <img src="assets/apiskeren.jpeg" alt="Muhammad Hafidz">
+                    </div>
+                </div>
+            </div>
+            <div class="code-snippet snippet-1">
+                <span class="key">const</span> dev = {<br>
+                &nbsp;&nbsp;name: <span class="str">'Hafidz'</span>,<br>
+                &nbsp;&nbsp;role: <span class="str">'Web Developer'</span><br>
+                };
+            </div>
+            <div class="code-snippet snippet-2">
+                <span class="key">function</span> <span class="val">createAwesome</span>() {<br>
+                &nbsp;&nbsp;<span class="key">return</span> <span class="str">'✨ magic'</span>;<br>
+                }
+            </div>
+        </div>
+    </div>
+</section>
+=======
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+>>>>>>> 028df4d (Pesan perubahan)
+
+    <!-- Background -->
+    <div class="grid-bg"></div>
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navbar -->
+    <nav class="navbar-custom" id="navbar">
+        <div class="nav-inner">
+            <a href="#home" class="nav-logo" data-cursor>
+                <span class="logo-mark">M</span>
+                <span class="logo-text">Hafidz</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#certificate">Certificate</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="nav-cta">Contact Me</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <i class="bi bi-list"></i>
+            </button>
+        </div>
+<<<<<<< HEAD
+        <div class="about-grid">
+            <div class="about-visual reveal reveal-left">
+                <div class="about-image-wrapper">
+                    <div class="about-image-content">
+                        <img src="assets/apiskeren.jpeg" alt="Muhammad Hafidz">
+                    </div>
+                    <div class="about-info-card">
+                        <div class="info-card-item">
+                            <div class="num" data-count="18">0</div>
+                            <div class="lbl">Tahun</div>
+                        </div>
+                        <div class="info-card-item">
+                            <div class="num" data-count="5">0</div>
+                            <div class="lbl">Skills</div>
+                        </div>
+                        <div class="info-card-item">
+                            <div class="num" data-count="4">0</div>
+                            <div class="lbl">Proyek</div>
+                        </div>
+                    </div>
+=======
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="dot"></span>
+                    Available for collaboration
+>>>>>>> 028df4d (Pesan perubahan)
+                </div>
+                <h1 class="hero-title">
+                    <span class="line"><span class="word">Hello, I'm</span></span>
+                    <span class="line"><span class="word text-gradient">Muhammad</span></span>
+                    <span class="line"><span class="word text-gradient">Hafidz</span></span>
+                </h1>
+                <p class="hero-subtitle">
+                    <span class="prompt">$</span>
+                    <span class="typewriter" id="typewriter"></span>
+                </p>
+                <p class="hero-desc">
+                    Siswa Program Keahlian Rekayasa Perangkat Lunak (RPL) yang memiliki minat dalam
+                    UI/UX Design, Web Development, serta pengembangan website modern yang responsif,
+                    menarik, dan mudah digunakan. <strong>Alumni PKL PT Rubic Kirana Solusindo</strong>
+                    yang telah berpengalaman membangun aplikasi web menggunakan Laravel, PHP Native,
+                    dan MySQL. Selalu antusias mempelajari teknologi baru untuk menciptakan solusi
+                    digital yang inovatif dan bermanfaat.
+                </p>
+<<<<<<< HEAD
+                <div class="skill-tags">
+                    <span class="skill-tag">Laravel 12</span>
+                    <span class="skill-tag">PHP Native</span>
+                    <span class="skill-tag">MySQL</span>
+                    <span class="skill-tag">Github</span>
+                    <span class="skill-tag">Bootstrap</span>
+                </div>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Responsive Design</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>UI/UX Design</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Web Development</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Database MySQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills">
+    <div class="section-container">
+        <div class="section-header centered reveal">
+            <div class="section-tag center">Keahlian</div>
+            <h2 class="section-title">Tech Stack & Skills</h2>
+            <p class="section-subtitle">Teknologi dan tools yang saya kuasai untuk membangun produk digital.</p>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card reveal reveal-delay-1">
+                <div class="skill-header">
+                    <div class="skill-icon-wrap"><i class="bi bi-layers-fill"></i></div>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <h4>Laravel 12</h4>
+                <div class="progress-track"><div class="progress-bar-custom" data-width="85"></div></div>
+            </div>
+            <div class="skill-card reveal reveal-delay-2">
+                <div class="skill-header">
+                    <div class="skill-icon-wrap"><i class="bi bi-filetype-php"></i></div>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <h4>PHP Native</h4>
+                <div class="progress-track"><div class="progress-bar-custom" data-width="85"></div></div>
+            </div>
+            <div class="skill-card reveal reveal-delay-3">
+                <div class="skill-header">
+                    <div class="skill-icon-wrap"><i class="bi bi-database"></i></div>
+                    <span class="skill-percent">80%</span>
+                </div>
+                <h4>MySQL</h4>
+                <div class="progress-track"><div class="progress-bar-custom" data-width="80"></div></div>
+            </div>
+            <div class="skill-card reveal reveal-delay-1">
+                <div class="skill-header">
+                    <div class="skill-icon-wrap"><i class="bi bi-github"></i></div>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <h4>Github</h4>
+                <div class="progress-track"><div class="progress-bar-custom" data-width="90"></div></div>
+            </div>
+            <div class="skill-card reveal reveal-delay-2">
+                <div class="skill-header">
+                    <div class="skill-icon-wrap"><i class="bi bi-bootstrap-fill"></i></div>
+                    <span class="skill-percent">80%</span>
+                </div>
+                <h4>Bootstrap</h4>
+                <div class="progress-track"><div class="progress-bar-custom" data-width="80"></div></div>
+            </div>
+            <div class="skill-card reveal reveal-delay-1">
+                <div class="skill-header">
+                    <div class="skill-icon-wrap"><i class="bi bi-palette-fill"></i></div>
+                    <span class="skill-percent">70%</span>
+                </div>
+                <h4>UI/UX Design</h4>
+                <div class="progress-track"><div class="progress-bar-custom" data-width="70"></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="portfolio">
+    <div class="section-container">
+        <div class="section-header centered reveal">
+            <div class="section-tag center">Portfolio</div>
+            <h2 class="section-title">Latest Projects</h2>
+            <p class="section-subtitle">Kumpulan project yang telah saya kerjakan dengan penuh dedikasi.</p>
+        </div>
+
+        <div class="portfolio-filter reveal">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="web">Web App</button>
+            <button class="filter-btn" data-filter="crud">CRUD</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+            <!-- Project 1 -->
+            <div class="project-card reveal reveal-delay-1" data-category="web">
+                <div class="project-image">
+                    <img src="assets/web.png" alt="Sistem Website Dinamis">
+                    <span class="project-cat-badge">Web App</span>
+                </div>
+                <div class="project-body">
+                    <h4>Sistem Website Dinamis</h4>
+                    <p>Website berbasis framework Laravel dengan fitur authentication dan dashboard admin.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Laravel</span>
+                        <span class="project-tag">PHP</span>
+                        <span class="project-tag">MySQL</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#" class="project-link">Live Demo <i class="bi bi-arrow-up-right"></i></a>
+                        <div class="project-icons">
+                            <a href="https://github.com/110309hafidz-oss" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="#" aria-label="Preview"><i class="bi bi-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card reveal reveal-delay-2" data-category="crud">
+                <div class="project-image">
+                    <img src="assets/squidgame.png" alt="CRUD Anggota Squidgame">
+                    <span class="project-cat-badge">CRUD</span>
+                </div>
+                <div class="project-body">
+                    <h4>CRUD Anggota Squidgame</h4>
+                    <p>Aplikasi CRUD sederhana menggunakan HTML, CSS, JS, dan PHP dengan database MySQL.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">HTML</span>
+                        <span class="project-tag">CSS</span>
+                        <span class="project-tag">JS</span>
+                        <span class="project-tag">PHP</span>
+                        <span class="project-tag">MySQL</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#" class="project-link">Live Demo <i class="bi bi-arrow-up-right"></i></a>
+                        <div class="project-icons">
+                            <a href="https://github.com/110309hafidz-oss" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="#" aria-label="Preview"><i class="bi bi-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card reveal reveal-delay-3" data-category="web">
+                <div class="project-image">
+                    <img src="assets/admin.png" alt="Admin Dashboard">
+                    <span class="project-cat-badge">Web App</span>
+                </div>
+                <div class="project-body">
+                    <h4>Admin Dashboard System</h4>
+                    <p>Antarmuka dashboard admin yang modern dan responsif untuk manajemen data website.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Laravel</span>
+                        <span class="project-tag">Blade</span>
+                        <span class="project-tag">Bootstrap</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="#" class="project-link">Live Demo <i class="bi bi-arrow-up-right"></i></a>
+                        <div class="project-icons">
+                            <a href="https://github.com/110309hafidz-oss" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="#" aria-label="Preview"><i class="bi bi-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <div class="section-container">
+        <div class="section-header reveal">
+            <div class="section-tag">Kontak</div>
+            <h2 class="section-title">Mari Bekerja Sama</h2>
+            <p class="section-subtitle">Punya pertanyaan, saran, atau peluang kolaborasi? Hubungi saya melalui kontak di bawah ini.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info reveal reveal-left">
+                <h3>Let's build something amazing together.</h3>
+                <p>Saya selalu terbuka untuk project baru, kolaborasi, atau sekadar ngobrol santai tentang teknologi. Hubungi saya melalui form atau kontak di bawah ini.</p>
+
+                <div class="contact-methods">
+                    <a href="mailto:110309hafidz@gmail.com" class="contact-method">
+                        <div class="contact-method-icon"><i class="bi bi-envelope-fill"></i></div>
+                        <div class="contact-method-body">
+                            <div class="label">Email</div>
+                            <div class="value">110309hafidz@gmail.com</div>
+                        </div>
+                    </a>
+                    <a href="tel:+6285780546820" class="contact-method">
+                        <div class="contact-method-icon"><i class="bi bi-telephone-fill"></i></div>
+                        <div class="contact-method-body">
+                            <div class="label">Telepon</div>
+                            <div class="value">+62 857-8054-6820</div>
+                        </div>
+                    </a>
+                    <a href="https://github.com/110309hafidz-oss" target="_blank" rel="noopener" class="contact-method">
+                        <div class="contact-method-icon"><i class="bi bi-github"></i></div>
+                        <div class="contact-method-body">
+                            <div class="label">GitHub</div>
+                            <div class="value">github.com/110309hafidz-oss</div>
+                        </div>
+                    </a>
+                    <div class="contact-method static">
+                        <div class="contact-method-icon"><i class="bi bi-person-fill"></i></div>
+                        <div class="contact-method-body">
+                            <div class="label">Nama</div>
+                            <div class="value">Muhammad Hafidz</div>
+=======
+                <div class="hero-actions">
+                    <a href="my_cv.pdf" class="btn-primary-custom" download data-cursor>
+                        <span>Download CV</span>
+                        <i class="bi bi-download"></i>
+                    </a>
+                    <a href="#projects" class="btn-outline-custom" data-cursor>
+                        <i class="bi bi-code-slash"></i>
+                        <span>My Projects</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3 data-count="18">0</h3>
+                        <p>Years Old</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 data-count="3">0</h3>
+                        <p>Months PKL</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 data-count="4">0</h3>
+                        <p>Projects</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="orbit">
+                    <div class="orbit-ring"><div class="orbit-dot"></div></div>
+                    <div class="orbit-ring"><div class="orbit-dot"></div></div>
+                    <div class="orbit-ring"><div class="orbit-dot"></div></div>
+                    <div class="avatar-container">
+                        <div class="avatar-inner">
+                            <img src="apiskeren.jpeg" alt="Muhammad Hafidz">
+                        </div>
+                    </div>
+                </div>
+                <div class="code-snippet snippet-1">
+                    <span class="key">const</span> dev = {<br>
+                    &nbsp;&nbsp;name: <span class="str">'Hafidz'</span>,<br>
+                    &nbsp;&nbsp;role: <span class="str">'Web Developer'</span><br>
+                    };
+                </div>
+                <div class="code-snippet snippet-2">
+                    <span class="key">function</span> <span class="val">createAwesome</span>() {<br>
+                    &nbsp;&nbsp;<span class="key">return</span> <span class="str">'✨ magic'</span>;<br>
+                    }
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <div class="section-tag">Tentang Saya</div>
+                <h2 class="section-title">Mengenal Lebih Dekat</h2>
+                <p class="section-subtitle">Pemuda 18 tahun yang passionate di bidang pengembangan website dan teknologi informasi.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-visual reveal reveal-left">
+                    <div class="about-image-wrapper">
+                        <div class="about-image-content">
+                            <img src="apiskeren.jpeg" alt="Muhammad Hafidz">
+                        </div>
+                        <div class="about-info-card">
+                            <div class="info-card-item">
+                                <div class="num" data-count="18">0</div>
+                                <div class="lbl">Tahun</div>
+                            </div>
+                            <div class="info-card-item">
+                                <div class="num" data-count="5">0</div>
+                                <div class="lbl">Skills</div>
+                            </div>
+                            <div class="info-card-item">
+                                <div class="num" data-count="4">0</div>
+                                <div class="lbl">Proyek</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal reveal-right">
+                    <h3>Web Developer & UI/UX Enthusiast</h3>
+                    <p>
+                        Saya merupakan pemuda berusia <strong>18 tahun</strong> yang memiliki minat di bidang
+                        pengembangan website dan teknologi informasi. Saya mampu membangun website modern dan
+                        responsif menggunakan <strong>Laravel 12, PHP Native, serta MySQL</strong>.
+                    </p>
+                    <p>
+                        Saya juga telah menyelesaikan <strong>Praktik Kerja Lapangan (PKL) di PT Rubic Kirana
+                        Solusindo</strong>, di mana saya terlibat langsung dalam pengembangan aplikasi web
+                        perusahaan, mulai dari perancangan database, pembuatan fitur CRUD, hingga optimasi
+                        antarmuka pengguna. Pengalaman ini mengasah kemampuan saya dalam bekerja tim,
+                        problem solving, dan pengembangan produk digital secara profesional.
+                    </p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Laravel 12</span>
+                        <span class="skill-tag">PHP Native</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Github</span>
+                        <span class="skill-tag">Bootstrap</span>
+                        <span class="skill-tag">PKL Bersertifikat</span>
+                    </div>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Responsive Design</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>UI/UX Design</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Web Development</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Database MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section-container">
+            <div class="section-header centered reveal">
+                <div class="section-tag" style="justify-content:center;">Keahlian</div>
+                <h2 class="section-title">Tech Stack & Skills</h2>
+                <p class="section-subtitle">Teknologi dan tools yang saya kuasai untuk membangun produk digital.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card reveal reveal-delay-1">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap"><i class="bi bi-layers-fill"></i></div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <h4>Laravel 12</h4>
+                    <div class="progress-track"><div class="progress-bar-custom" data-width="85"></div></div>
+                </div>
+                <div class="skill-card reveal reveal-delay-2">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap"><i class="bi bi-filetype-php"></i></div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <h4>PHP Native</h4>
+                    <div class="progress-track"><div class="progress-bar-custom" data-width="85"></div></div>
+                </div>
+                <div class="skill-card reveal reveal-delay-3">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap"><i class="bi bi-database"></i></div>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <h4>MySQL</h4>
+                    <div class="progress-track"><div class="progress-bar-custom" data-width="80"></div></div>
+                </div>
+                <div class="skill-card reveal reveal-delay-1">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap"><i class="bi bi-github"></i></div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <h4>Github</h4>
+                    <div class="progress-track"><div class="progress-bar-custom" data-width="90"></div></div>
+                </div>
+                <div class="skill-card reveal reveal-delay-2">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap"><i class="bi bi-bootstrap-fill"></i></div>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <h4>Bootstrap</h4>
+                    <div class="progress-track"><div class="progress-bar-custom" data-width="80"></div></div>
+                </div>
+                <div class="skill-card reveal reveal-delay-1">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap"><i class="bi bi-palette-fill"></i></div>
+                        <span class="skill-percent">70%</span>
+                    </div>
+                    <h4>UI/UX Design</h4>
+                    <div class="progress-track"><div class="progress-bar-custom" data-width="70"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="section-container">
+            <div class="section-header centered reveal">
+                <div class="section-tag" style="justify-content:center;">Pengalaman</div>
+                <h2 class="section-title">Perjalanan & Pengalaman</h2>
+                <p class="section-subtitle">Rekam jejak pendidikan, pelatihan, dan pengalaman kerja yang membentuk keahlian saya.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal reveal-left">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2024 — 2025</div>
+                        <h4>Praktik Kerja Lapangan (PKL)</h4>
+                        <div class="company">PT Rubic Kirana Solusindo</div>
+                        <p>
+                            Terlibat dalam pengembangan aplikasi web internal perusahaan menggunakan Laravel
+                            dan MySQL. Bertanggung jawab merancang database, membuat fitur CRUD, melakukan
+                            testing, serta berkolaborasi dengan tim developer profesional. Berhasil
+                            menyelesaikan seluruh tugas yang diberikan dengan predikat baik.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal reveal-right">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 — Sekarang</div>
+                        <h4>Program Keahlian Rekayasa Perangkat Lunak</h4>
+                        <div class="company">SMK / Sekolah Kejuruan</div>
+                        <p>
+                            Menempuh pendidikan di jurusan RPL dengan fokus pada pemrograman web,
+                            basis data, pemodelan sistem, dan pengembangan perangkat lunak modern.
+                            Aktif mengerjakan project sekolah dan belajar mandiri melalui platform online.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal reveal-left">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 — 2025</div>
+                        <h4>Freelance & Project Pribadi</h4>
+                        <div class="company">Self-Employed / Personal Project</div>
+                        <p>
+                            Membangun berbagai project website seperti sistem CRUD, admin dashboard, dan
+                            website dinamis berbasis Laravel. Mengasah kemampuan desain UI/UX dan optimasi
+                            responsivitas untuk pengalaman pengguna yang lebih baik.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificate PKL Section -->
+    <section id="certificate" class="certificate-section">
+        <div class="section-container">
+            <div class="section-header centered reveal">
+                <div class="section-tag" style="justify-content:center;">Sertifikasi</div>
+                <h2 class="section-title">Sertifikat PKL</h2>
+                <p class="section-subtitle">Bukti pengalaman Praktik Kerja Lapangan di PT Rubic Kirana Solusindo.</p>
+            </div>
+
+            <!-- CARD SERTIFIKAT YANG SUDAH DIPERBAIKI -->
+            <div class="cert-card reveal">
+                <div class="cert-preview" id="certPreview">
+                    <span class="cert-preview-badge"><i class="bi bi-patch-check-fill"></i> Verified</span>
+                    <img src="sertifikat-pkl.jpg" alt="Sertifikat PKL PT Rubic Kirana Solusindo">
+                    <div class="cert-preview-overlay">
+                        <i class="bi bi-zoom-in"></i>
+                    </div>
+                </div>
+                <div class="cert-body">
+                    <div class="cert-org">
+                        <i class="bi bi-building-fill-check"></i>
+                        PT Rubic Kirana Solusindo
+                    </div>
+                    <h3>Sertifikat Praktik Kerja Lapangan</h3>
+                    <div class="cert-role">Web Developer Intern</div>
+                    <div class="cert-meta">
+                        <div class="cert-meta-item">
+                            <i class="bi bi-calendar-check-fill"></i>
+                            <span>Juli 2024 — Oktober 2024</span>
+                        </div>
+                        <div class="cert-meta-item">
+                            <i class="bi bi-clock-fill"></i>
+                            <span>3 Bulan</span>
+                        </div>
+                    </div>
+                    <p>
+                        Sertifikat ini diberikan sebagai bukti bahwa <strong style="color:var(--accent-primary);">Muhammad Hafidz</strong>
+                        telah melaksanakan dan menyelesaikan Praktik Kerja Lapangan di PT Rubic Kirana Solusindo
+                        dengan predikat <strong style="color:var(--accent-secondary);">Baik</strong>. Selama PKL, beliau
+                        berkontribusi dalam pengembangan aplikasi web internal perusahaan menggunakan Laravel,
+                        PHP, dan MySQL.
+                    </p>
+                    <div class="cert-actions">
+                        <button class="cert-btn primary" id="certOpenBtn">
+                            <i class="bi bi-eye-fill"></i>
+                            <span>Lihat Sertifikat</span>
+                        </button>
+                        <a href="assets/sertifikat-pkl.jpg" download class="cert-btn outline">
+                            <i class="bi bi-download"></i>
+                            <span>Unduh</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="portfolio">
+        <div class="section-container">
+            <div class="section-header centered reveal">
+                <div class="section-tag" style="justify-content:center;">Portfolio</div>
+                <h2 class="section-title">Latest Projects</h2>
+                <p class="section-subtitle">Kumpulan project yang telah saya kerjakan dengan penuh dedikasi.</p>
+            </div>
+
+            <div class="portfolio-filter reveal">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="web">Web App</button>
+                <button class="filter-btn" data-filter="crud">CRUD</button>
+                <button class="filter-btn" data-filter="pkl">PKL</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+            </div>
+
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- Project PKL 1 -->
+                <div class="project-card reveal reveal-delay-1" data-category="pkl web">
+                    <div class="project-image">
+                        <img src="web.png" alt="Aplikasi Web Internal PT Rubic Kirana Solusindo">
+                        <span class="project-cat-badge pkl">PKL Project</span>
+                    </div>
+                    <div class="project-body">
+                        <h4>Aplikasi Web Internal</h4>
+                        <p>Proyek PKL di PT Rubic Kirana Solusindo — sistem web internal dengan fitur autentikasi, manajemen data, dan dashboard admin berbasis Laravel.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Laravel</span>
+                            <span class="project-tag">PHP</span>
+                            <span class="project-tag">MySQL</span>
+                            <span class="project-tag">Bootstrap</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="#" class="project-link">Detail <i class="bi bi-arrow-up-right"></i></a>
+                            <div class="project-icons">
+                                <a href="https://github.com/110309hafidz-oss" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                                <a href="#" aria-label="Preview"><i class="bi bi-eye"></i></a>
+                            </div>
+>>>>>>> 028df4d (Pesan perubahan)
+                        </div>
+                    </div>
+                </div>
+
+<<<<<<< HEAD
+                <div class="contact-socials">
+                    <div class="contact-socials-title">Temukan Saya Di</div>
+                    <div class="contact-socials-grid">
+                        <a href="https://www.instagram.com/hafidzgaze" target="_blank" rel="noopener" class="social-link instagram" data-cursor aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://www.tiktok.com/@hafidzmuhammad111" target="_blank" rel="noopener" class="social-link tiktok" data-cursor aria-label="TikTok">
+                            <i class="bi bi-tiktok"></i>
+                            <span>TikTok</span>
+                        </a>
+                        <a href="https://github.com/110309hafidz-oss" target="_blank" rel="noopener" class="social-link github" data-cursor aria-label="GitHub">
+                            <i class="bi bi-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="mailto:110309hafidz@gmail.com" class="social-link gmail" data-cursor aria-label="Gmail">
+                            <i class="bi bi-envelope-fill"></i>
+                            <span>Gmail</span>
+                        </a>
+                    </div>
+                </div>
+=======
+                <!-- Project 1: Web -->
+                <div class="project-card reveal reveal-delay-2" data-category="web">
+                    <div class="project-image">
+                        <img src="web.png" alt="Sistem Website Dinamis">
+                        <span class="project-cat-badge">Web App</span>
+                    </div>
+                    <div class="project-body">
+                        <h4>Sistem Website Dinamis</h4>
+                        <p>Website berbasis framework Laravel dengan fitur authentication dan dashboard admin.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Laravel</span>
+                            <span class="project-tag">PHP</span>
+                            <span class="project-tag">MySQL</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="#" class="project-link">Live Demo <i class="bi bi-arrow-up-right"></i></a>
+                            <div class="project-icons">
+                                <a href="https://github.com/110309hafidz-oss" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                                <a href="#" aria-label="Preview"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: CRUD -->
+                <div class="project-card reveal reveal-delay-3" data-category="crud">
+                    <div class="project-image">
+                        <img src="squidgame.png" alt="CRUD Anggota Squidgame">
+                        <span class="project-cat-badge">CRUD</span>
+                    </div>
+                    <div class="project-body">
+                        <h4>CRUD Anggota Squidgame</h4>
+                        <p>Aplikasi CRUD sederhana menggunakan HTML, CSS, JS, dan PHP dengan database MySQL.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JS</span>
+                            <span class="project-tag">PHP</span>
+                            <span class="project-tag">MySQL</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="#" class="project-link">Live Demo <i class="bi bi-arrow-up-right"></i></a>
+                            <div class="project-icons">
+                                <a href="https://github.com/110309hafidz-oss" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                                <a href="#" aria-label="Preview"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Web (Admin) -->
+                <div class="project-card reveal reveal-delay-1" data-category="web">
+                    <div class="project-image">
+                        <img src="admin.png" alt="Admin Dashboard">
+                        <span class="project-cat-badge">Web App</span>
+                    </div>
+                    <div class="project-body">
+                        <h4>Admin Dashboard System</h4>
+                        <p>Antarmuka dashboard admin yang modern dan responsif untuk manajemen data website.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Laravel</span>
+                            <span class="project-tag">Blade</span>
+                            <span class="project-tag">Bootstrap</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="#" class="project-link">Live Demo <i class="bi bi-arrow-up-right"></i></a>
+                            <div class="project-icons">
+                                <a href="https://github.com/110309hafidz-oss" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                                <a href="#" aria-label="Preview"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Design -->
+                <div class="project-card reveal reveal-delay-2" data-category="design">
+                    <div class="project-image">
+                        <img src="web.png" alt="UI/UX Design Portfolio">
+                        <span class="project-cat-badge">Design</span>
+                    </div>
+                    <div class="project-body">
+                        <h4>UI/UX Design Portfolio</h4>
+                        <p>Desain antarmuka modern untuk website portfolio dan landing page dengan fokus pada user experience.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Figma</span>
+                            <span class="project-tag">UI Design</span>
+                            <span class="project-tag">Prototyping</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="#" class="project-link">Preview <i class="bi bi-arrow-up-right"></i></a>
+                            <div class="project-icons">
+                                <a href="https://github.com/110309hafidz-oss" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                                <a href="#" aria-label="Preview"><i class="bi bi-eye"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <div class="section-tag">Kontak</div>
+                <h2 class="section-title">Mari Bekerja Sama</h2>
+                <p class="section-subtitle">Punya pertanyaan, saran, atau peluang kolaborasi? Hubungi saya melalui kontak di bawah ini.</p>
+>>>>>>> 028df4d (Pesan perubahan)
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info reveal reveal-left">
+                    <h3>Let's build something amazing together.</h3>
+                    <p>Saya selalu terbuka untuk project baru, kolaborasi, atau sekadar ngobrol santai tentang teknologi. Hubungi saya melalui form atau kontak di bawah ini.</p>
+
+                    <div class="contact-methods">
+                        <a href="https://110309hafidz@gmail.com" target="_blank" rel="noopener" class="contact-method">
+                            <div class="contact-method-icon"><i class="bi bi-google"></i></div>
+                            <div>
+                                <div class="label">Email</div>
+                                <div class="value">110309hafidz@gmail.com</div>
+                            </div>
+                        </a>
+                        <a href="tel:+6285780546820" class="contact-method">
+                            <div class="contact-method-icon"><i class="bi bi-telephone-fill"></i></div>
+                            <div>
+                                <div class="label">Telepon</div>
+                                <div class="value">+62 857-8054-6820</div>
+                            </div>
+                        </a>
+                        <a href="https://github.com/110309hafidz-oss" target="_blank" rel="noopener" class="contact-method">
+                            <div class="contact-method-icon"><i class="bi bi-github"></i></div>
+                            <div>
+                                <div class="label">GitHub</div>
+                                <div class="value">github.com/110309hafidz-oss</div>
+                            </div>
+                        </a>
+                        <div class="contact-method" style="cursor:default;">
+                            <div class="contact-method-icon"><i class="bi bi-person-fill"></i></div>
+                            <div>
+                                <div class="label">Nama</div>
+                                <div class="value">Muhammad Hafidz</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <div class="contact-socials-title">Temukan Saya Di</div>
+                        <div class="contact-socials-grid">
+                            <a href="https://www.instagram.com/hafidzgaze" target="_blank" rel="noopener" class="social-link instagram" data-cursor aria-label="Instagram">
+                                <i class="bi bi-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="https://www.tiktok.com/@hafidzmuhammad111" target="_blank" rel="noopener" class="social-link tiktok" data-cursor aria-label="TikTok">
+                                <i class="bi bi-tiktok"></i>
+                                <span>TikTok</span>
+                            </a>
+                            <a href="https://github.com/110309hafidz-oss" target="_blank" rel="noopener" class="social-link github" data-cursor aria-label="GitHub">
+                                <i class="bi bi-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://110309hafidz@gmail.com" target="_blank" rel="noopener" class="social-link google" data-cursor aria-label="Google">
+                                <i class="bi bi-envelope-fill"></i>
+                                <span>Gmail</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper reveal reveal-right">
+                    <div class="form-alert" id="formAlert"></div>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" class="form-control-custom" placeholder="Masukkan nama lengkap Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" class="form-control-custom" placeholder="email@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-control-custom" placeholder="Topik pesan" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan</label>
+                            <textarea id="message" class="form-control-custom" placeholder="Tuliskan komentar atau saran Anda..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit" data-cursor>
+                            <span>Kirim Pesan</span>
+                            <i class="bi bi-send-fill"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h3>Muhammad Hafidz</h3>
+                    <p>Web developer yang membantu bisnis dan individu tampil beda di dunia digital dengan solusi web yang inovatif.</p>
+                    <div class="footer-social">
+                        <a href="https://github.com/110309hafidz-oss" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="https://www.110309hafidz@gmail.com" target="_blank" rel="noopener" aria-label="Google"><i class="bi bi-google"></i></a>
+                        <a href="https://www.instagram.com/hafidzgaze" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@hafidzmuhammad111" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#certificate">Certificate</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Keahlian</h4>
+                    <ul>
+                        <li><a href="#skills">Laravel 12</a></li>
+                        <li><a href="#skills">PHP Native</a></li>
+                        <li><a href="#skills">MySQL</a></li>
+                        <li><a href="#skills">Github</a></li>
+                        <li><a href="#skills">Bootstrap</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Muhammad Hafidz. All Rights Reserved.</p>
+                <p class="credit">Crafted with <span>♥</span> using HTML, CSS, JS & Bootstrap</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Certificate Modal -->
+    <div class="cert-modal" id="certModal">
+        <div class="cert-modal-content">
+            <button class="cert-modal-close" id="certCloseBtn" aria-label="Close">
+                <i class="bi bi-x-lg"></i>
+            </button>
+            <img src="sertifikat-pkl.jpg" alt="Sertifikat PKL PT Rubic Kirana Solusindo">
+        </div>
+    </div>
+
+<<<<<<< HEAD
+<!-- Footer -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <h3>Muhammad Hafidz</h3>
+                <p>Web developer yang membantu bisnis dan individu tampil beda di dunia digital dengan solusi web yang inovatif.</p>
+                <div class="footer-social">
+                    <a href="https://github.com/110309hafidz-oss" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                    <a href="mailto:110309hafidz@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+                    <a href="https://www.instagram.com/hafidzgaze" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@hafidzmuhammad111" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Keahlian</h4>
+                <ul>
+                    <li><a href="#skills">Laravel 12</a></li>
+                    <li><a href="#skills">PHP Native</a></li>
+                    <li><a href="#skills">MySQL</a></li>
+                    <li><a href="#skills">Github</a></li>
+                    <li><a href="#skills">Bootstrap</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Muhammad Hafidz. All Rights Reserved.</p>
+            <p class="credit">Crafted with <span>♥</span> using HTML, CSS, JS & Bootstrap</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Scroll to Top -->
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+=======
+    <!-- JS Terpisah -->
+    <script src="main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+>>>>>>> 028df4d (Pesan perubahan)
+</body>
+</html>
